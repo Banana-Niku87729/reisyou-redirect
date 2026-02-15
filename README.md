@@ -1,0 +1,2 @@
+# reisyou-redirect
+うおｗ
